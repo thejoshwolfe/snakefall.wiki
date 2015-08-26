@@ -15,3 +15,5 @@
 [Fruit Maze](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&17&25?*z0*G0*41*D01303030111*A011011313031*A010*23101*A013131313131*50*210*3301*5014*003131313131*50*2101*2301*A013031311011*A01110303031*D0*41*z0*C0/s0?234&233&232&231/) by [XeroOl](https://github.com/XeroOl)
 
 [Box Bridge](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&14&24?*z0*z0*00*012*F0*11*F011*2040011*z021*5011211*202*70*31*D0*3102*50/b1?227&251&252&228/b2?169&145&146&170/b3?87&88&112&111/s0?249&248&247/s1?225&224&223/) by [XeroOl](https://github.com/XeroOl)
+
+[Please add animations](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&17&19?*z0*V01*z005*605*f03*Z02*B0222*40242*C0111*60/s0?159&158&139&120&121&122&103&84&83&82&81/) by [XeroOl](https://github.com/XeroOl)
