@@ -43,3 +43,7 @@
 [Fruit Maze 2](http://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&31?*z0*f0111000111*H010001110001*D04*001*10101*G010001010001*H0101000101*I0100010001*J01011101*J0100010001*I0101000101*H010001010001*G0101*10101*G010001110001*H0111000111*W0/s1?172&171&170&169/f14?147/f3?395/f11?143/f12?141/f0?211/f0?149/f0?302/f0?235/f5?391/f6?389/f7?451/f4?453/f2?457/f1?397/f15?209/f10?205/f9?203/f0?270/f0?271/f0?239/f0?238/f0?237/f0?268/f0?267/f0?298/f0?329/f0?330/f0?361/f0?362/f0?363/f0?332/f0?333/f0?424/f0?459/f0?365/f0?359/f0?241/f0?176/) by [XeroOl](https://github.com/XeroOl)
 
 [Tight Space](http://wolfesoftware.com/snakefall/#level=HyRr4JK1&14&21?*D02*G02*G02*G02*601*b0*72*5052002*60*42002*G02*B04*002*G0*12*F052*20*71*02*20/s2?28&27&26&25&24&23&22&21/s1?49&48&47&46&45&44&43&42/s0?70&69&68/f0?102/) by [XeroOl](https://github.com/XeroOl)
+
+# See Also
+
+List of [Experimental](https://github.com/thejoshwolfe/snakefall/wiki/Experimental) puzzles using new and unstable features of the game that might be deleted later.
