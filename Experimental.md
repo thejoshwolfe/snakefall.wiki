@@ -8,3 +8,5 @@
 [Platformway to Heaven](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&18&16?04*l06*B06*F0*02*306*00*012*5060*11200066*40111*506022111*106*501*606*001*20101*201*10100*41*30*41*001*00*21*10*2100111*20*01*0011000/s0?114&113&129/b0?187&188&139/) by [thejoshwolfe](https://github.com/thejoshwolfe)
 
 [Under Cover 2](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&7&12?*j021*6042*16*402*30/s1?31&30&29&28&27/s2?15&16&17&18&19/s3?55&54&53&52&51/s0?39&40&41&42&43/f0?73/) by [XeroOl](https://github.com/XeroOl)
+
+[Low Clearance](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&15&31?*B01*Q01*Q01*Q01*Q01*D04*801*Q01*m0*F6*z0*z0*w0/b0?204&235&234&203/s0?196&195&194&193&192/s2?134&133&132&131&130/s1?165&164&163&162&161/s3?227&226&225&224&223/) by [XeroOl](https://github.com/XeroOl)
