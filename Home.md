@@ -44,6 +44,7 @@
 
 [Tight Space](http://wolfesoftware.com/snakefall/#level=HyRr4JK1&14&21?*D02*G02*G02*G02*601*b0*72*5052002*60*42002*G02*B04*002*G0*12*F052*20*71*02*20/s2?28&27&26&25&24&23&22&21/s1?49&48&47&46&45&44&43&42/s0?70&69&68/f0?102/) by [XeroOl](https://github.com/XeroOl)
 
+[Floating Fruits](http://wolfesoftware.com/snakefall/#level=HyRr4JK1&10&9?*804*v02*012*60/f0?24/f1?37/f2?43/s0?69&68&67&66/) by [XeroOl](https://github.com/XeroOl)
 # See Also
 
 List of [Experimental](https://github.com/thejoshwolfe/snakefall/wiki/Experimental) puzzles using new and unstable features of the game that might be deleted later.
