@@ -48,6 +48,7 @@
 
 [Skyscraper](http://wolfesoftware.com/snakefall/#level=HyRr4JK1&20&28?*z0*004*z0*z0*z0*z0*z0*z0*C0*810110*K1*00*a1/b0?429&430&458&457/b1?432&460&459&431/b2?433&461&462&434/b3?463&435&436&464/b4?466&465&437&438/s0?407&406&405&404/) by [XeroOl](https://github.com/XeroOl)
 
+[Fruit Maze 3](http://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&12?*114*4141000*31*2014*01*401114001*10*01*404111*301114*001*1011*601*704*01*30*11001000*114*00*4101004*214000*614*21/f0?16/f1?17/f2?18/f3?26/f4?27/f5?28/f6?29/f7?30/f8?31/f9?38/f10?39/f11?40/f12?41/f13?42/f14?43/f15?44/f16?45/f17?50/f18?51/f19?53/f20?54/f21?55/f22?56/f23?57/f24?62/f25?63/f26?64/f27?65/f28?66/f29?67/f30?68/f31?69/f32?74/f33?75/f34?76/f35?77/f36?78/f37?79/f38?80/f39?85/f40?86/f41?87/f42?88/f43?90/f44?91/f45?92/f46?93/f47?94/f48?97/f49?98/f50?99/f51?100/f52?101/f53?102/f54?103/f55?104/f56?105/f57?106/s0?108/f58?109/f59?110/f60?111/f61?112/f62?113/f63?114/f64?115/f65?116/f66?117/f67?118/f68?124/f69?125/f70?126/f71?127/f72?128/f73?129/f74?130/f75?136/f76?137/f77?139/f78?140/f79?141/f80?148/f81?149/f82?150/f83?151/f84?160/f85?162/f86?163/f87?172/f88?173/f89?174/) by [XeroOl](https://github.com/XeroOl)
 # See Also
 
 List of [Experimental](https://github.com/thejoshwolfe/snakefall/wiki/Experimental) puzzles using new and unstable features of the game that might be deleted later.
