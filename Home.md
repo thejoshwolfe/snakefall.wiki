@@ -86,6 +86,8 @@
 
 [Balancing Act](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&31?*01*M011011*J0*11*N0*0101110001*G01110111*L011011*M011*P011*P01101*N0*01*9011*80*11*70*01*101*10*11*70*0100*01*10*01*101001*0011*0011*20111*201001*704*20111*201001*402*50111*201001*701*20111*201001*701*201/b0?299&294/f0?416/f3?153/b1?390&219&188/s0?64&63&32/s1?265&266&297/s2?28&29/f1?148/) by [IHNN](https://steamcommunity.com/id/IHNN/).
 
+[Temple](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&20&40?*b1*A0*31*D0110*32*40111*70*3201102*102*I02*10201102022202*30*02*70202220201102024202*I0202420201100020002*401*902000200011000*12*30*02*70*1200011*Y0*01*W0*01*U0*21*U0*21*U0*21*U0*21*V0*11*202*O0*11*202*N0*212*102*N0*81222*410*510*j1/f25?325/f26?483/f27?526/f10?569/f0?652/s4?705/f8?670/f11?550/f6?220/f12?258/f1?196/f4?238/f2?665/b3?612/b4?625/f3?255/f5?138/) by [Joel Fox](https://joelthefox.github.io/)
+
 # See Also
 
 List of [Experimental](https://github.com/thejoshwolfe/snakefall/wiki/Experimental) puzzles using new and unstable features of the game that might be deleted later.
