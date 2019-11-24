@@ -91,3 +91,7 @@
 # See Also
 
 List of [Experimental](https://github.com/thejoshwolfe/snakefall/wiki/Experimental) puzzles using new and unstable features of the game that might be deleted later.
+
+# Solutions
+
+See the [Solutions](https://github.com/thejoshwolfe/snakefall/wiki/Solutions) page for community-contributed solutions.
