@@ -22,6 +22,8 @@ These are community-contributed solutions. Proceed at your own risk of spoilers!
 
 [Keyhole](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&27&12?*z0*L02*702*702*702*702*702*50402*702*702*702*702*702*q0*21*20*21*20*21000222*21222/b0?256&244&232&233&234&246&258&257&269&65&66&67&68&64&63&62&61/s1?184&185&197&196/s2?208&209&221&220/f0?128/#replay=nmGTi8PB&1lddd*0rull2lu*0r1u2rruuldl1rrrurruuulluuu2uuu1u2*2luur1luuurrrd*1lu2rur1rrru*3luuu2rrruuu1r*0uru2luuu1*0u) solution by [Gooby](https://github.com/jmdiamond3)
 
+(Floating Fruits)[https://wolfesoftware.com/snakefall/#level=HyRr4JK1&10&9?*804*v02*012*60/f0?24/f1?37/f2?43/s0?69&68&67&66/#replay=nmGTi8PB&uuurulldluurr*1ulddlluullurrrdruull*2u] solution by [Gooby](https://github.com/jmdiamond3)
+
 [Bumpy Road](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&15&30?*z0*z0*z0*z0*z0*t04*10220022002200220022002200220022112211221122112211221122112211/b0?335/b1?365/s1?277&276&275&274&273&272/s0?307&306&305&304&303&302/s2?247&246&245&244&243&242/#replay=nmGTi8PB&uull1u*0lddrruuul2u*0ldddr1u2r1uuu2rr1rrr2ull0luurrrdlll2u1rru*2ldrr0u1r0l1uu*1r0lll2*0r0ul2r1ru*0luullld*1rulll0ul1ulllddrru*6r0lu*0rddlll1u*2lu*1rur2*2rurrru*1rddd1rruu*0rddd0u*2r) solution by [Gooby](https://github.com/jmdiamond3)
 
 [Level 0 "Checkmark Underpass"](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&31?*t1000*L1*20*D1*A0*61*H0*41*J0*41*J0*51*I011100*31*101*9011100*01*701*6011100111*201*C01100011*K0110*01*101*F010*02*50111222*601*30111*G011*001000*812*B04*I0/b0?417&418&388&358&359&328&416&385&329/b1?344&473&474/s1?414&413&412/s2?228/f0?360/f1?455/#replay=nmGTi8PB&1rdrruuldl2rlrrr1ur2rrr1uururrrdll2r1uuldldllddr2lll1r2l1u2*1l1llluuruu*3rurrrdd*6lu*1ld*1luuururuulddlddd*2rdd) solution by [Gooby](https://github.com/jmdiamond3)
