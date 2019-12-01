@@ -26,6 +26,8 @@ These are community-contributed solutions. Proceed at your own risk of spoilers!
 
 [Turn Around](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&9&14?*A01*90111*70*112*40100011*40104001*401*001*40111*70*210012*00/s0?103&102&88&74/s1?101&87&73&59/#replay=nmGTi8PB&rrruu1rrruruuruulddldl0luurddl1luul0llluull) solution by [thejoshwolfe](https://github.com/thejoshwolfe)
 
+[Turn Around 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&9&14?*A01*90111*70*112*40100011*40104001*401*001*40111*70*21012*10/s0?102&88&74/s1?101&87&73/#replay=nmGTi8PB&rrruu1rrr0lurdl1ruruldlllulu0*0lulu) solution by [Gooby](https://github.com/jmdiamond3)
+
 [There and Back Again](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&31?*z0*z0*p04011*A0*51*z0*z0*z0*g01*A0*21*602*101*001000*A1002*101*001/b1?403&435&467&437&407&375&343&373&405/b0?479&293/s0?445&444&443&442/s4?476&475&474/f0?17/f1?30/#replay=nmGTi8PB&u*3lu4ullullulluulululld*6r0ur4rrullddrrru0ruulll4ldrru0u4rdruu0lldrrr4l0ruuu4lurulddl0lulullldrrulldddrr4u0ruur4l0uulurull4lluu0uuurururruururrrdllul*0urddlllulld*1rdllulldlu4rrruur0l*0u4ulur0r4r0*0u4ulurr0r*0u4uur0rrrdll4ulurrddllu0uulul*0urrulur4lurdr0u4r0uuluruuu*5rulluurrru*0ruu*2ldddrruu*Aldd4uruul0rrurruuu4ldd0ulllurrruuu4ruu0lldddr4l0ruuu4lur0uuru4urul0lu4uu0u4rr0*5ruu4ulld*4r0u4r0r*0uluuruull4ur0uu*1r4*2rdd0rd) solution by [Gooby](https://github.com/jmdiamond3)
 
 [You Don't Have To Wait For Animations](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&16&15?*K1000*51001*10*3100102020*3100102224*3100100022*31*40*310122*00*11*005*1011*205*201101*50101101*5210110*71011*9011*9011*901/b0?102&42/s0?137&136&151&166&181/f0?36/#replay=nmGTi8PB&*2ruuuluuu*2l*0u*3rdddlulurulurruululuuull*0urrdrrdd) solution by [Gooby](https://github.com/jmdiamond3)
