@@ -1,6 +1,6 @@
 
-|Snakebird Levels|Creator|Notes|Solution|
-|----|----|----|----|
+|Snakebird Levels|Creator|Notes|
+|----|----|----|
 |[Disabilities Act](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&17&29?*z0*10*11*I0111000111*K03*z0*z0*R03*701*704*003*701*E0122*002211122*00221*401110*910111*z0*M0/s0?323&322&351/s1?43/s2?101&102&131&160&159&158&129&100/)|[thejoshwolfe](https://github.com/thejoshwolfe)|
 |[Crashing Down](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&17&31?*z0*z0*z0*Q03*704*z0*H01*P0111*G03*20*11*203*E0*31*D0111000*51000111*60*H1*X0/b0?199&170&168&167&197&171&203&165&173&205&195&164&163&194&174&175&206&106&201&44&108&46/s1?426/s0?408/)|[thejoshwolfe](https://github.com/thejoshwolfe)|
 |[Etch-a-sketch](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&14&21?*M0*71*601*531*60130*331*601*531*601*531*601*034*031*601*531*601*531*601*33031*601*531*601*521*50*91*40*91*00/s0?70/s1?202/)|[inukoblainc](https://github.com/inukoblainc)|
