@@ -1,3 +1,4 @@
+Note that solutions contain spoilers.
 
 |Snakebird Level|Creator|Note|Solution|
 |---|:---:|:---:|:---:|
