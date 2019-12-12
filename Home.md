@@ -67,7 +67,7 @@ Note that solutions contain spoilers.
 
 # Experimental Snakebird Puzzles
 
-[Experimental Template]()
+[Experimental Template](https://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&23&34?*z0*z0*z0*z0*z0*z0*z0*z0*z0*z0*z0*z000/)
 
 |Snakebird Level|Creator|Note|Solution|
 |---|:---:|:---:|:---:|
