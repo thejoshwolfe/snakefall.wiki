@@ -4,7 +4,7 @@
 
 Note that solutions contain spoilers.
 
-|Snakebird Level|Creator|Note|Solution|
+|Snakebird Level|Creator|Note|Solution/Verified|
 |---|:---:|:---:|:---:|
 |[Disabilities Act](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&17&29?*z0*10*11*I0111000111*K03*z0*z0*R03*701*704*003*701*E0122*002211122*00221*401110*910111*z0*M0/s0?323&322&351/s1?43/s2?101&102&131&160&159&158&129&100/)|[thejoshwolfe](https://github.com/thejoshwolfe)||[&#9745;](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&29?*z0*10*11*I0111000111*z0*z0*z00001*704*C01*E0122*002211122*00221*401110*910111*z0*M0/s0?323&322&351/s1?43/s2?101&102&131&160&159&158&129&100/f0?130/f1?292/f2?321/#replay=nmGTi8PB&ullurrdllu*1rdrrr1*1lr0urrr1rrr0uurr1rr0ulll1lll0urrrd2d1rr0dr1r0rrd1rr0rr1rr0r1rr0u*0r1*1r0ru)|
 |[Crashing Down](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&17&31?*z0*z0*z0*Q03*704*z0*H01*P0111*G03*20*11*203*E0*31*D0111000*51000111*60*H1*X0/b0?199&170&168&167&197&171&203&165&173&205&195&164&163&194&174&175&206&106&201&44&108&46/s1?426/s0?408/)|[thejoshwolfe](https://github.com/thejoshwolfe)||[&#9745;](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&31?*z0*z0*z0*c04*z0*H01*P0111*N0*11*L0*31*D0111000*51000111*60*H1*X0/b0?199&170&168&167&197&171&203&165&173&205&195&164&163&194&174&175&206&106&201&44&108&46/s1?426/s0?408/f0?225/f1?377/f2?395/#replay=nmGTi8PB&1u*0lulululululu*3lululu*0ruldl0rrr1urr0rr1ur0r1ur0r1ur0r1ur0r1uu0r1*1rulululuuluu*3lu*1rurrrurrru*1ld*2rururu*2l0r1urrr0rrr1r0r1*0u)|
