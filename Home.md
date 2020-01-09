@@ -2,9 +2,9 @@
 
 [Standard Template](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&29?*z0*z0*z0*z0*z0*z0*z0*Y0/)
 
-S/V (Solution/Verified) - A blue checkmark contains the solution, and a black checkmark confirms the level is possible but does not reveal the solution
+S (Solvable) - Checkmark indicates a legal solution exists for a puzzle. Links are temporarily empty but will eventually contain proof of completion without revealing the solution.
 
-|Snakebird Level|Creator|Note|S/V|
+|Snakebird Level|Creator|Note|S|
 |---|:---:|:---:|:---:|
 |[Disabilities Act](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&17&29?*z0*10*11*I0111000111*K03*z0*z0*R03*701*704*003*701*E0122*002211122*00221*401110*910111*z0*M0/s0?323&322&351/s1?43/s2?101&102&131&160&159&158&129&100/)|[thejoshwolfe](https://github.com/thejoshwolfe)||[&#9745;]()|
 |[Crashing Down](http://wolfesoftware.com/snakefall/#level=3tFRIoTU&17&31?*z0*z0*z0*Q03*704*z0*H01*P0111*G03*20*11*203*E0*31*D0111000*51000111*60*H1*X0/b0?199&170&168&167&197&171&203&165&173&205&195&164&163&194&174&175&206&106&201&44&108&46/s1?426/s0?408/)|[thejoshwolfe](https://github.com/thejoshwolfe)||[&#9745;]()|
