@@ -67,7 +67,7 @@ S (Solvable) - Checkmark indicates a legal solution exists for a puzzle. **Links
 |[Top Shelf 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&27&28?*z0*z0*o01*N01*G0*41*B0111*z0*z0*z0*z0*604*z0*z0*z0*10*1100*51*60/b0?180&208&209&181/b1?183&211&659/b2?207&206&205/b3?210/b4?230&229&228&649/s2?706&705&704&703&702/)|[Gooby](https://github.com/jmdiamond3)||[&#9745;]()|
 |[Plinko](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&23&29?*u011*N01*O0110*91*A0101*M0101*M01011*001*G01041*401*C01011*L01010001*I0101*A01*70101*M0101*501*C010102*K01012001*I0101*C01*5010102*K0101*301*E01*O01*O0101*M010102*H0/b12?180&181&182&183&184&213/b0?93/b1?94/b2?95/b3?96/b4?97/b5?98/b6?99/b7?100/b8?101/b9?102/b10?103/b11?104/s1?70&71&72&73&74&75/s0?90/s2?69&68&67&66&65&64/)|[Gooby](https://github.com/jmdiamond3)||[&#9745;]()|
 |[The Puppet Master](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&21&41?*002*F02*G02*U04*102*F02*G02*501*502*H0*F1*D05*q05*801*z0*z0*002221*I01*z0*B01*z0*z0*z0*z0*h0*F1*D0/b1?146&719&593&473&311&273&285/b0?128&744&629&507&345&189&248&577/b2?372&331&290/s1?752&793&794/s3?55&96/f0?537/)|[Gooby](https://github.com/jmdiamond3)||[&#9745;]()|
---------------------------------------
+---
 
 # Experimental Snakebird Puzzles
 
