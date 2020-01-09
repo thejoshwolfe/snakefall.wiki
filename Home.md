@@ -2,7 +2,7 @@
 
 [Standard Template](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&29?*z0*z0*z0*z0*z0*z0*z0*Y0/)
 
-S (Solvable) - Checkmark indicates a legal solution exists for a puzzle. **Links are temporarily empty but will eventually contain proof of completion without revealing the solution.**
+S (Solvable) - Checkmark indicates a legal solution exists for a puzzle. **Links are temporarily empty but will eventually contain proof of completion without revealing solutions.**
 
 |Snakebird Level|Creator|Note|S|
 |---|:---:|:---:|:---:|
