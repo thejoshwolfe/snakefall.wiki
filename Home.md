@@ -75,6 +75,7 @@ S/V (Solution/Verified) - A blue checkmark contains the solution, and a black ch
 |[add portal diagrams](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&23?*91*601*3010541*6010*11010111*601*1010101*80*11010101*801*1010001*8010*51*80101*301*605010*3101*801*501*80*71*z0*w0*J1/s6?262&261&260&259&258&257&256&255&254&253&276&299&322&345&346&347&348&349&350&351&352&353&354&331&308&285&284&283&282&281&280&279&278&277&300&323&324&325&326&327&328&329&330&307&306&305&304&303&302&301/)|[eff96](https://github.com/eff96)|level above is easy|yes|
 |[fruit is too far 1](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&10?*z0*N02*002*00110011*002*002*704*80*21*I0/b1?114&134/s2?132&131/s3?137&138&148&158/f0?23/)|[eff96](https://github.com/eff96)|also who deleted my level not cool|yes|
 |[fruit is too far 2](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&14&42?*k02*b01*002*b01*W04*z0*z0*a01*b01*b01*b01*b01*b01*Q0/s0?305&306&348&390&432&474&516/s7?179&178/s5?264&263&262&304&346&388&430&472/s2?220&221&222&223&265&307&349&391&433/f0?159/)|[eff96](https://github.com/eff96)|has anyone heard of saw con|yes|
+|[fruit is too far 3](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&18&17?*z0*s01*k01*A04*V01*T01*g0/b0?157&158/b1?141&142/s4?242&243&244&261&278/s1?226&227&228&245&262/s3?89&106/f0?32/)|[eff96](https://github.com/eff96)|im not good at making levels|yes|
 ---
 
 # Experimental Snakebird Puzzles
