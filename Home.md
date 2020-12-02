@@ -2,7 +2,7 @@
 
 [Standard Template](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&29?*z0*z0*z0*z0*z0*z0*z0*Y0/)
 
-S/V (Solution/Verified) - A blue checkmark contains the solution, and a green checkmark confirms the level is possible but does not reveal the solution. The absence of a checkmark does not necessarily indicate a solution does not exist.
+S/V (Solution/Verified) - A blue checkmark contains the solution, while a green checkmark confirms the level is possible but does not reveal the solution. The absence of a checkmark does not necessarily indicate a solution does not exist.
 
 |Snakebird Level|Creator|Note|S/V|
 |---|:---:|:---:|:---:|
@@ -88,11 +88,33 @@ S/V (Solution/Verified) - A blue checkmark contains the solution, and a green ch
 
 # Experimental Snakebird Puzzles
 
-[Experimental Template 1](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/) - Platform
+<details>
+<summary><a href=https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/>Experimental Template 1</a></summary>
 
-[Experimental Template 2](https://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/) - Wood Platform, One Way Wall (UDLR), Diggable Foam/Dirt, One Time Gate, 12 colors
+* Platform which is solid to the edges of snakes and blocks
+</details>
 
-[Experimental Template 3](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/) - Platform (UDLR), Wood Platform, Diggable Dirt/Foam, One Time Gate, 8 colors
+<details>
+<summary><a href=https://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/>Experimental Template 2</a></summary>
+
+* Wood Platform which supports any part of a snake or block, but can be pushed through
+* One Way Wall (UDLR) which is solid to any part of a snake or block
+* Foam which can be destroyed by pushing or teleporting something into it
+* Diggable Dirt which can only be destroyed by slithering into it 
+* One Time Gate which closes when it is no longer occupied, after the first gravity step
+* 12 snake colors
+</details>
+
+<details>
+<summary><a href=https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/>Experimental Template 3</a></summary>
+
+* Platform (UDLR) which is solid to the edges of snakes and blocks
+* Wood Platform which supports the edges of a snake or block, but can be pushed through
+* Foam which can be destroyed by pushing or teleporting something into it
+* Diggable Dirt which can only be destroyed by slithering into it 
+* One Time Gate which closes when it is no longer occupied
+* 8 snake colors
+</details>
 
 Experimental levels do not currently support replays, so they can only be verified. The [Snakefall Redesign](https://jmdiamond3.github.io/Snakefall-Redesign/) (under development) supports replays with experimental elements.
 
