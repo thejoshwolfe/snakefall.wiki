@@ -1,6 +1,6 @@
-# Standard Snakebird Puzzles
+# Vanilla Snakebird Puzzles
 
-[Standard Template](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&29?*z0*z0*z0*z0*z0*z0*z0*Y0/)
+**[Vanilla Template](https://karoo13.github.io/snakefall/vanilla/#level=HyRr4JK1&17&29?*z0*z0*z0*z0*z0*z0*z0*Y0/)** (links to a more up-to-date fork)
 
 S/V (Solution/Verified) - A blue checkmark contains the solution, while a green checkmark confirms the level is possible but does not reveal the solution. The absence of a checkmark does not necessarily indicate a solution does not exist.
 
@@ -95,52 +95,35 @@ S/V (Solution/Verified) - A blue checkmark contains the solution, while a green 
 
 # Experimental Snakebird Puzzles
 
-<details>
-<summary><a href=https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/>Experimental Template 1</a></summary>
-
-* Platform that is solid to the edges of snakes and blocks
-</details>
-
-<details>
-<summary><a href=https://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/>Experimental Template 2</a></summary>
-
-* Wood Platform that supports any part of a snake or block, but can be pushed through
-* One Way Wall (UDLR) that is solid to any part of a snake or block
-* Foam that can be destroyed by pushing or teleporting something into it
-* Diggable Dirt that can only be destroyed by slithering into it 
-* One Time Gate that closes when it is no longer occupied, after the first gravity step
-* 12 snake colors
-</details>
-
-<details>
-<summary><a href=https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&17&31?*z0*z0*z0*z0*z0*z0*z0*z0*30/>Experimental Template 3</a></summary>
-
+**[Patashu Remix](https://karoo13.github.io/snakefall/patashu-remix/)**
 * Platform (UDLR) that is solid to the edges of snakes and blocks
-* Wood Platform that supports the edges of a snake or block, but can be pushed through
-* Foam that can be destroyed by pushing or teleporting something into it
+* Wood Platform that can be pushed through
+* Foam that can be destroyed by pushing or teleporting into it
 * Diggable Dirt that can only be destroyed by slithering into it 
 * One Time Gate that closes when it is no longer occupied
-* 8 snake colors
+* More snake and block colors
 </details>
 
-Experimental levels do not currently support replays, so they can only be verified. The [Snakefall Redesign](https://jmdiamond3.github.io/Snakefall-Redesign/) (under development) supports replays with experimental elements.
+**[Snakefall Redesign](https://jmdiamond3.github.io/Snakefall-Redesign/)** (under development)
+* Greatly improved graphics, but unstable performance
+* Several new elements on top of those in patashu-remix
 
 |Snakebird Level|Creator|Note|S/V|
 |---|:---:|:---:|:---:|
-|[Under Cover](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&11&14?001*80111*W02*5016161000*2600101*30201110140002001*101200210012120111001100*0121*001*001*20/s4?48&49&50&51&52/f1?81/f0?79/s3?34&35&36&37&38/)|[XeroOl](https://github.com/XeroOl)|Level series: Under Cover →<br>Under Cover 2 → Low Clearance ⇉<br>A: Under Cover 3 → Prison Escape →<br>Prison Escape Extreme → Alcatraz<br>B: Lower Clearance → Lower Clearancer|&#9989;|
-|[Snake Filter](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&19&9?*L04*702112*A016612*001001001*101*0011001*2066*t0*11*00*11*00/b0?61&35/b1?83&74&75/s1?147&146&145&144/s2?138&137&136&135/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
-|[Platformway to Heaven](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&18&16?04*l06*B06*F0*02*306*00*012*5060*11200066*40111*506022111*106*501*606*001*20101*201*10100*41*30*41*001*00*21*10*2100111*20*01*0011000/s0?114&113&129/b0?187&188&139/)|[thejoshwolfe](https://github.com/thejoshwolfe)||&#9989;|
-|[Under Cover 2](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&7&12?*j021*6042*16*402*30/s1?31&30&29&28&27/s2?15&16&17&18&19/s3?55&54&53&52&51/s0?39&40&41&42&43/f0?73/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
-|[Low Clearance](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&15&31?*B01*Q01*Q01*Q01*Q01*D04*801*Q01*m0*F6*z0*z0*w0/b0?204&235&234&203/s0?196&195&194&193&192/s2?134&133&132&131&130/s1?165&164&163&162&161/s3?227&226&225&224&223/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
-|[Baited Trap](http://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&16&13?*F04*J0*11*4010001*4010001*4010001*4016661*u0*11*d0/s0?134&135&136&137&138&151&150&149&148&147/f0?71/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
+|[Under Cover](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&11&14?001*80111*W02*5016161000*2600101*30201110140002001*101200210012120111001100*0121*001*001*20/s4?48&49&50&51&52/f1?81/f0?79/s3?34&35&36&37&38/)|[XeroOl](https://github.com/XeroOl)|Level series: Under Cover →<br>Under Cover 2 → Low Clearance ⇉<br>A: Under Cover 3 → Prison Escape →<br>Prison Escape Extreme → Alcatraz<br>B: Lower Clearance → Lower Clearancer|&#9989;|
+|[Snake Filter](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&19&9?*L04*702112*A016612*001001001*101*0011001*2066*t0*11*00*11*00/b0?61&35/b1?83&74&75/s1?147&146&145&144/s2?138&137&136&135/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
+|[Platformway to Heaven](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&18&16?04*l06*B06*F0*02*306*00*012*5060*11200066*40111*506022111*106*501*606*001*20101*201*10100*41*30*41*001*00*21*10*2100111*20*01*0011000/s0?114&113&129/b0?187&188&139/)|[thejoshwolfe](https://github.com/thejoshwolfe)||&#9989;|
+|[Under Cover 2](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&7&12?*j021*6042*16*402*30/s1?31&30&29&28&27/s2?15&16&17&18&19/s3?55&54&53&52&51/s0?39&40&41&42&43/f0?73/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
+|[Low Clearance](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&15&31?*B01*Q01*Q01*Q01*Q01*D04*801*Q01*m0*F6*z0*z0*w0/b0?204&235&234&203/s0?196&195&194&193&192/s2?134&133&132&131&130/s1?165&164&163&162&161/s3?227&226&225&224&223/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
+|[Baited Trap](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&16&13?*F04*J0*11*4010001*4010001*4010001*4016661*u0*11*d0/s0?134&135&136&137&138&151&150&149&148&147/f0?71/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
 |[Gateway to Freedom](http://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&17&20?*q03*N01*00*11oo*90*11*20*12*10*012*10*11*20*01*10*11*20*01*12*01*40*81*50*61*90*31*B01114*E011101221110o0o0011001110*21*2011001110*11*301100/s3?64&65/s5?73&72&71/b0?262&277/)|[LevelWorld](https://github.com/Fargogoosey)||&#9989;|
-|[House on Fire](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&35&49?*z0*o0*41*Z0*81*G0101*80*C1*E0101*60*G1*C0101*40*K1*A0101*20*O1*80101*00*S1*6010100*010*R1*4010*310*B1*00*A1*20101*H02*001100*02*801016*110*6100100020001002000*21*201016*9021120*0122*A01*20101600011002*01*601112*0026*201*201012*002000*110026*701226*201*201016001010101000110006*202*0022*301*201016002*6011226*5020226*201*201016*40211101*0021200012120226*002*40101602*40110101*0026*30226*306*10101602260211101*20200260222*00261*00116*101016000602002*30100026*4026*2016*101016222622000601001*5020001126*306*1010160006000206*501001020*126*2026*1010160001*106000*110022*002*006*306*101016*101002620010001*00620016*716*101016*3010600010401*40161*606*10101601*3061001000100221001161*40116*1010160001*5010001*00100016*6016*101016*101*3010051005000201*7016*1010160002*002*0010001*0010001*70162*001000*9210001202210001*502016*10*E1000*I161*z0*V0/b0?151&150&149/b1?795&746&697&648&599&550&452/b2?572&621&669&668&667&816/b3?578&676&725&823/b4?579/b5?580&678&727&776&874/b6?764&763&762&761&760&711&710&708&810&859&1105/b7?822/b8?842&844&850&1438/b9?848/b10?871/b11?920/b12?944/b13?969/b14?1215&1166&1068&1019&970/b15?1216&1167&1069&971/b16?1020/b18?1067&1116&1214/b20?1347&1151&1150/b21?1290/b22?1364&1363&1362/b23?1410/b24?1412/b25?1459/b26?1461/b27?1506&1555/b28?1557&1508/b29?1559&1510/b30?1511&1560/b34?1046/b17?1449&1448&1497/s3?1565/f6?1495/b19?1106/f8?1548/f5?1403/f3?1062/f0?567/f1?793/f2?876/f4?1318/f7?1524/)|[Gooby](https://github.com/jmdiamond3)||&#9989;|
-|[Underground](https://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&23&33?0*Bt0*zt*zt*zt*zt*zt*Xt4*zt*zt*zt*zt*Wt3*it0*Tt/b0?16/s5?0/s6?725/)|[Gooby](https://github.com/jmdiamond3)||&#9989;|
-|[Bundók](https://wolfesoftware.com/snakefall/experimental/patashu-puzzle-pack-1/#level=3tFRIoTU&20&15?*O04*90222*T01*402*60100021*801220010001*J02*50102002*001*R010001*202*202002*E020202020002002*A02*9t00*B1/b0?3/b1?4/b2?5/b3?8/b4?9/b5?11/b6?13&133/s0?190&191&192&193/s2?283&284/b9?6/)|[Gooby](https://github.com/jmdiamond3)|4/1 Update Fixes Shortcuts|&#9989;|
-|[Prison Escape](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&11&28?40002*402*z0*z0*m0*L6*z0*I0/b0?158&159&187&186/b4?5&173&174&6&7&175&176&8&9&177&178&10&11&179&180&12&68&61&117&124/s0?39&67&95&123&151/s1?38&66&94&122&150/s2?37&65&93&121&149/s3?36&64&92&120&148/s4?35&63&91&119&147/s5?34&62&90&118&146/)|[Karoo13](https://karoo13.itch.io)||&#9989;|
+|[House on Fire](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&35&49?*z0*o0*41*Z0*81*G0101*80*C1*E0101*60*G1*C0101*40*K1*A0101*20*O1*80101*00*S1*6010100*010*R1*4010*310*B1*00*A1*20101*H02*001100*02*801016*110*6100100020001002000*21*201016*9021120*0122*A01*20101600011002*01*601112*0026*201*201012*002000*110026*701226*201*201016001010101000110006*202*0022*301*201016002*6011226*5020226*201*201016*40211101*0021200012120226*002*40101602*40110101*0026*30226*306*10101602260211101*20200260222*00261*00116*101016000602002*30100026*4026*2016*101016222622000601001*5020001126*306*1010160006000206*501001020*126*2026*1010160001*106000*110022*002*006*306*101016*101002620010001*00620016*716*101016*3010600010401*40161*606*10101601*3061001000100221001161*40116*1010160001*5010001*00100016*6016*101016*101*3010051005000201*7016*1010160002*002*0010001*0010001*70162*001000*9210001202210001*502016*10*E1000*I161*z0*V0/b0?151&150&149/b1?795&746&697&648&599&550&452/b2?572&621&669&668&667&816/b3?578&676&725&823/b4?579/b5?580&678&727&776&874/b6?764&763&762&761&760&711&710&708&810&859&1105/b7?822/b8?842&844&850&1438/b9?848/b10?871/b11?920/b12?944/b13?969/b14?1215&1166&1068&1019&970/b15?1216&1167&1069&971/b16?1020/b18?1067&1116&1214/b20?1347&1151&1150/b21?1290/b22?1364&1363&1362/b23?1410/b24?1412/b25?1459/b26?1461/b27?1506&1555/b28?1557&1508/b29?1559&1510/b30?1511&1560/b34?1046/b17?1449&1448&1497/s3?1565/f6?1495/b19?1106/f8?1548/f5?1403/f3?1062/f0?567/f1?793/f2?876/f4?1318/f7?1524/)|[Gooby](https://github.com/jmdiamond3)||&#9989;|
+|[Underground](https://karoo13.github.io/snakefall/patashu-remix/#level=3tFRIoTU&23&33?0*Bt0*zt*zt*zt*zt*zt*Xt4*zt*zt*zt*zt*Wt3*it0*Tt/b0?16/s5?0/s6?725/)|[Gooby](https://github.com/jmdiamond3)||&#9989;|
+|[Bundók](https://karoo13.github.io/snakefall/patashu-remix/#level=3tFRIoTU&20&15?*O04*90222*T01*402*60100021*801220010001*J02*50102002*001*R010001*202*202002*E020202020002002*A02*9t00*B1/b0?3/b1?4/b2?5/b3?8/b4?9/b5?11/b6?13&133/s0?190&191&192&193/s2?283&284/b9?6/)|[Gooby](https://github.com/jmdiamond3)|4/1 Update Fixes Shortcuts|&#9989;|
+|[Prison Escape](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&11&28?40002*402*z0*z0*m0*L6*z0*I0/b0?158&159&187&186/b4?5&173&174&6&7&175&176&8&9&177&178&10&11&179&180&12&68&61&117&124/s0?39&67&95&123&151/s1?38&66&94&122&150/s2?37&65&93&121&149/s3?36&64&92&120&148/s4?35&63&91&119&147/s5?34&62&90&118&146/)|[Karoo13](https://karoo13.itch.io)||&#9989;|
 |[Prison Escape Extreme](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&11&30?4000*02*q0*02*q0*02*o0o0*02*I06000*J6*z0*O0/b0?170&171&201&200/b4?8&188&189&9&10&190&191&11&12&192&193&13&14&194/s0?44&74&104&134&164/s1?43&73&103&133&163/s2?42&72&102&132&162/s3?41&71&101&131&161/s4?40&70&100&130&160/s5?39&69&99&129&159/s6?38&68&98&128&158/)|[Karoo13](https://karoo13.itch.io)|You're gonna PEE yourself|&#9989;|
 |[Puppet Master's Revenge](https://karoo13.github.io/snakefall/patashu-remix/#level=3tFRIoTU&21&41?*W022033*002*F02*90l02*002*F02*90l*202*501*502*H0*F1*D05*q05*801*z0*z0*302*I01*z0*B01*o02*a02*a02*z0*V0l*a0l*O0*710*31*B042/b0?128&744&629&507&345&189&248&577/b1?146&719&593&473&311&273&285/b2?372&331&290/s1?711&752&793/s3?55&96/)|[Karoo13](https://karoo13.itch.io)|Derived from Gooby's The Puppet Master|&#9989;|
-|[Lower Clearance](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&9&19?*501004*B01*E01*E01*E01*E01*80*96*b0/s0?102&101&100&99&98/s1?83&82&81&80&79/s2?64&63&62&61&60/s3?45&44&43&42&41/f0?31/)|[Karoo13](https://karoo13.itch.io)||&#9989;|
-|[Lower Clearancer](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&9&26?*70411*K011*K011*K011*K011*K011*C0*E6*q0/s1?57&83&109&110&136/s2?33&59&85&111&137/s3?34&60&86&112&138/s0?62&88&114&113&139/f1?119/f0?122/f2?125/)|[Joel Fox](https://joelthefox.github.io/)|Inspired by Karoo13's Lower Clearance|&#9989;|
-|[Under Cover 3](https://wolfesoftware.com/snakefall/experimental/patashu-remix-1/#level=HyRr4JK1&9&23?*z0*n0*31*C0*D60002*I04002*F0/b0?106&107&130&129/s0?100&99&98&97&96/s1?77&76&75&74&73/s2?54&53&52&51&50/s3?31&30&29&28&27/s4?8&7&6&5&4/)|[Karoo13](https://karoo13.itch.io)||&#9989;|
+|[Lower Clearance](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&9&19?*501004*B01*E01*E01*E01*E01*80*96*b0/s0?102&101&100&99&98/s1?83&82&81&80&79/s2?64&63&62&61&60/s3?45&44&43&42&41/f0?31/)|[Karoo13](https://karoo13.itch.io)||&#9989;|
+|[Lower Clearancer](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&9&26?*70411*K011*K011*K011*K011*K011*C0*E6*q0/s1?57&83&109&110&136/s2?33&59&85&111&137/s3?34&60&86&112&138/s0?62&88&114&113&139/f1?119/f0?122/f2?125/)|[Joel Fox](https://joelthefox.github.io/)|Inspired by Karoo13's Lower Clearance|&#9989;|
+|[Under Cover 3](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&9&23?*z0*n0*31*C0*D60002*I04002*F0/b0?106&107&130&129/s0?100&99&98&97&96/s1?77&76&75&74&73/s2?54&53&52&51&50/s3?31&30&29&28&27/s4?8&7&6&5&4/)|[Karoo13](https://karoo13.itch.io)||&#9989;|
 |[Alcatraz](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&11&35?4*1022*6022*H02*60o02*q02*60o02*H022*6022*S0o*J022*6022*B066*00*M6*z0*d0/b4?8&218&219&9&10&220&221&11&12&222&223&13&14&224&225&15&16&226&227&17&87&78&148&157/b0?200&201&236&235/s0?51&86&121&156&191/s1?50&85&120&155&190/s2?49&84&119&154&189/s3?48&83&118&153&188/s4?47&82&117&152&187/s5?46&81&116&151&186/s6?45&80&115&150&185/s7?44&79&114&149&184/)|[Joel Fox](https://joelthefox.github.io/)|Inspired by Karoo13's Prison Escape series|&#9989;|
