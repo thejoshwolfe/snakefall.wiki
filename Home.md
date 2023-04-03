@@ -93,7 +93,7 @@ S/V (Solution/Verified) - A blue checkmark contains the solution, while a green 
 |[Ogee](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&16?*z00002*A05*F011002*4020011*90*01*602*21*5011100111*4011*0011*4011*0011*4041*0011*30511*0011*30211*00112*3011*0011*00/b0?91/s2?88&89&105&121/s3?87&86&102/)|[Karoo13](https://karoo13.itch.io)||[&#9745;](https://wolfesoftware.com/snakefall/#level=HyRr4JK1&17&16?*z00002*A05*F011002*4020011*90*01*602*21*5011100111*4011*0011*4011*0011*4041*0011*30511*0011*30211*00112*3011*0011*00/b0?91/s2?88&89&105&121/s3?87&86&102/#replay=nmGTi8PB&2uurddrrr3rrrurrrd2ull3ll2uluu3ululur2rrdllulld3ulu2r3u2r3luul2ru*0luur3urul2uurd3uldr2d3rullurullurd*0ldd2llddluur3r2r)|
 ---
 
-# Experimental Snakebird Puzzles
+# Enhanced Snakebird Puzzles
 
 **[Patashu Remix](https://karoo13.github.io/snakefall/patashu-remix/)**
 * Platform (UDLR) that is solid to the edges of snakes and blocks
@@ -110,6 +110,7 @@ S/V (Solution/Verified) - A blue checkmark contains the solution, while a green 
 
 |Snakebird Level|Creator|Note|S/V|
 |---|:---:|:---:|:---:|
+|[Tutorial Island](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&17&31?*o04*v0o*E0ddd*50o*80*2u*y011*P0*01*O011*001*K01t*0011*I0t1t1*00t001*80*31ttt11000t011*70*C1tt11ff*50*510*61ff*60*4100*51f*70*31000*51*20/s4?351&350&349/b0?397&398/b6?392&361/f2?163/f1?431/f0?328/)|[Karoo13](https://karoo13.itch.io)||[&#9745;](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&17&31?*o04*v0o*E0ddd*50o*80*2u*y011*P0*01*O011*001*K01t*0011*I0t1t1*00t001*80*31ttt11000t011*70*C1tt11ff*50*510*61ff*60*4100*51f*70*31000*51*20/s4?351&350&349/b0?397&398/b6?392&361/f2?163/f1?431/f0?328/#replay=nmGTi8PB&4rrrdrruururru*0rddlulluuluu*3rdddrrrullluuulllulu*0lulluluululu*0lurrrdlllu*1rdrruurrd*0rddruuuruluuulurruull*0urruu)|
 |[Under Cover](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&11&14?001*80111*W02*5016161000*2600101*30201110140002001*101200210012120111001100*0121*001*001*20/s4?48&49&50&51&52/f1?81/f0?79/s3?34&35&36&37&38/)|[XeroOl](https://github.com/XeroOl)|Level series: Under Cover →<br>Under Cover 2 → Low Clearance ⇉<br>A: Under Cover 3 → Prison Escape →<br>Prison Escape Extreme → Alcatraz<br>B: Lower Clearance → Lower Clearancer|&#9989;|
 |[Snake Filter](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&19&9?*L04*702112*A016612*001001001*101*0011001*2066*t0*11*00*11*00/b0?61&35/b1?83&74&75/s1?147&146&145&144/s2?138&137&136&135/)|[XeroOl](https://github.com/XeroOl)||&#9989;|
 |[Platformway to Heaven](https://karoo13.github.io/snakefall/patashu-remix/#level=HyRr4JK1&18&16?04*l06*B06*F0*02*306*00*012*5060*11200066*40111*506022111*106*501*606*001*20101*201*10100*41*30*41*001*00*21*10*2100111*20*01*0011000/s0?114&113&129/b0?187&188&139/)|[thejoshwolfe](https://github.com/thejoshwolfe)||&#9989;|
