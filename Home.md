@@ -1,3 +1,4 @@
+### [>> Rating sheet for Custom Levels <<](https://docs.google.com/spreadsheets/d/1J6tzAwiecO1aw2njhS6aP1at567368U7vlfAZQTcgBE/edit?usp=sharing)
 # Vanilla Snakebird Puzzles
 
 **[Snakefall Vanilla](https://karoo13.github.io/snakefall/vanilla/)** (links to a more up-to-date fork)
@@ -107,7 +108,6 @@ S/V (Solution/Verified) - A blue checkmark links to a solution, which might not 
 |[Level](https://karoo13.github.io/snakefall/vanilla/#level=HyRr4JK1&11&13?1*00400100011*301120*01*50*0100042221010004*401001*501001*404*01*50*01*50*01*50*0100*41/b0?15/s0?36&35&34&33/s1?65&78/s2?2&1&14/s3?24&11&10&9/)|[Nicraftin](https://discord.com/users/421108905561686037) & [tuurep](https://github.com/tuurep)|rename this and the note below|[&#9745;](https://karoo13.github.io/snakefall/vanilla/#level=HyRr4JK1&11&13?1*00400100011*301120*01*50*0100042221010004*401001*501001*404*01*50*01*50*01*50*0100*41/b0?15/s0?36&35&34&33/s1?65&78/s2?2&1&14/s3?24&11&10&9/#replay=nmGTi8PB&rdd*3l2rrd0urru2*1rurrdl0ruuu2ur0ruuu2uu3d*0l2l0llddr2*0luulurdd0uuu3lldddruull0ll2rur0lluru3uruu2r3uluuu0ulluuulld*0rddldrrulu3lullurr0l2ur0uruuu3ulurru2r3lllu1rurr0*2ruuu)|
 |[Exit Strategy](https://karoo13.github.io/snakefall/vanilla/#level=HyRr4JK1&12&11?*60101242124211*60101242120211*50110120040021101*0040011012*2011*3040*012*20*010*112*91/s0?105&104&103&102/s1?93&92&91/s2?30&31/s3?8&9/)|[Karoo13](https://karoo13.itch.io)|Derived from an older version of Level|[&#9745;](https://karoo13.github.io/snakefall/vanilla/#level=HyRr4JK1&12&11?*60101242124211*60101242120211*50110120040021101*0040011012*2011*3040*012*20*010*112*91/s0?105&104&103&102/s1?93&92&91/s2?30&31/s3?8&9/#replay=nmGTi8PB&1r0u1r0uruuu1uu2*0l0r1luru0uu1ld0ll1lu0ll1urulu0luuu1lllddrrr0luurddl1uuruldd0uuu2*0ldrr0ruuul1rr2rrr1ul0lldddr1urr2rr0urdr1d0u1r2d0uruuu1uu3*0l0r1l2lll1uru0uu1ll0*0ld1luu2l0dd2u1rdl2r1luu2d1r2l1dluu2u3*0ldrr2r3rru0r1l2ru0rrru)|
 
-#
 # Enhanced Snakebird Puzzles
 
 **[Snakefall Remix](https://karoo13.github.io/snakefall/remix/)**
@@ -117,7 +117,6 @@ S/V (Solution/Verified) - A blue checkmark links to a solution, which might not 
 * Diggable Dirt that can only be destroyed by slithering into it
 * One Time Gate that closes when it is no longer occupied
 * More snake and block colors
-</details>
 
 **[Snakefall Redesign](https://jmdiamond3.github.io/Snakefall-Redesign/)** (under development)
 * Greatly improved graphics, but unstable performance and buggy
