@@ -167,9 +167,15 @@ S/V (Solution/Verified) - A blue checkmark links to a solution, which might not 
 |[Alcatraz](https://karoo13.github.io/snakefall/remix/#level=HyRr4JK1&11&35?4*1022*6022*H02*60o02*q02*60o02*H022*6022*S0o*J022*6022*B066*00*M6*z0*d0/b4?8&218&219&9&10&220&221&11&12&222&223&13&14&224&225&15&16&226&227&17&87&78&148&157/b0?200&201&236&235/s0?51&86&121&156&191/s1?50&85&120&155&190/s2?49&84&119&154&189/s3?48&83&118&153&188/s4?47&82&117&152&187/s5?46&81&116&151&186/s6?45&80&115&150&185/s7?44&79&114&149&184/)|[Joel Fox](https://joelthefox.github.io/)|Inspired by Karoo13's Prison Escape series|:white_check_mark:|
 |[5-Second Rule](https://karoo13.github.io/snakefall/remix/#level=HyRr4JK1&15&15?*z0*d022*1022*302*102*402*102*402*102*402*102*402*102*O0104000/s1?94&95&96&97&98&99&100/s3?85&84&83&82&81&80&79/p0?110/p1?111/p2?112/p3?113/p4?114/p5?125/p6?126/p7?127/p8?128/p9?129/)|[Karoo13](https://karoo13.itch.io)||[:ballot_box_with_check:](https://karoo13.github.io/snakefall/remix/#level=HyRr4JK1&15&15?*z0*d022*1022*302*102*402*102*402*102*402*102*402*102*O0104000/s1?94&95&96&97&98&99&100/s3?85&84&83&82&81&80&79/p0?110/p1?111/p2?112/p3?113/p4?114/p5?125/p6?126/p7?127/p8?128/p9?129/#replay=nmGTi8PB&1uurrd3d*0l1lddd3u1rrurrull3urrddllddd1u3r1rd3uur1dl3uruuldlddd1u3r1rdd3uur1lurul3ruuldl1ldrur3drrr1rr)|
 
-# Timmy Snakebird Puzzles
+# Glitched Snakebird Puzzles
 
-This is the tab for levels that abuse of glitches. Don't let Karoo know I added this to the wiki...
+Here are all of the levels that abuse glitches in one way or another.
+
+The main glitches we know are:
+
+* Infinite falling in portals
+* Overlapping Snakes
+* Timmy Mechanic (snakes with holes)
 
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Level&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Creator&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|S/V|
 |---|:---:|:---:|:---:|
