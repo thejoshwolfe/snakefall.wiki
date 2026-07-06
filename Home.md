@@ -13,25 +13,25 @@ Levels that are close derivatives of others' work should acknowledge the source 
 <td width="50%" valign="top">
 
 <b>:ballot_box_with_check: Regular Replay</b><br>
-Links to a replay that solves the level, which isn't always the creator's intended solution.
+Replay that solves the level, intended way or not.
 
 <b>:white_check_mark: Verified</b><br>
-Confirms the level is possible, but no solution replay is currently available.
+Confirms the level is possible, but no replay is available.
 
 <b>🔹 Representative Replay</b><br>
-Links to a replay that solves a scaled down version of the level, in case the level repeats move sequences.
+Replay that solves a scaled down version of the level.
 
 </td>
 <td width="50%" valign="top">
 
 <b>🎥 Solution Video</b><br>
-Links to an uploaded video of the level's solution, in case making a replay is impossible.
+Links to an uploaded video of the level's solution.
 
 <b>🧿 Esoteric Replay</b><br>
-Links to a replay that meets the creator's intended goal, but doesn't regularly solve the level
+Replay that meets the creator's goal, not a regular solve.
 
 <b>🧩 Esoteric Level</b><br>
-Confirms the level has a solution, but it's not just reaching the exit with all snakes.
+Confirms it has a solution that isn't beating the level.
 
 </td>
 </tr>
