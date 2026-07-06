@@ -16,7 +16,7 @@ Levels that are close derivatives of others' work should acknowledge the source 
 Replay that solves the level, intended way or not.
 
 <b>:white_check_mark: Verified</b><br>
-Confirms the level is possible, but no replay is available.
+Confirms the level is possible, but there's no replay.
 
 <b>🔹 Representative Replay</b><br>
 Replay that solves a scaled down version of the level.
