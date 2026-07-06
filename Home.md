@@ -28,7 +28,7 @@ Replay that solves a scaled down version of the level.
 Links to an uploaded video of the level's solution.
 
 <b>🧿 Esoteric Replay</b><br>
-Replay that meets the creator's goal, not a regular solve.
+Replay meets the creator's goal, not a regular solve.
 
 <b>🧩 Esoteric Level</b><br>
 Confirms it has a solution that isn't beating the level.
