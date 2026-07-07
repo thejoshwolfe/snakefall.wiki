@@ -16,7 +16,7 @@ Levels that are close derivatives of others' work should acknowledge the source 
 <td width="50%" valign="top">
 
 <b>:ballot_box_with_check: Regular Replay</b><br>
-Links to a replay that solves the level, not always the creator's intended solution.
+Links to a solution replay, not always the one intended by the creator.
 
 <b>:white_check_mark: Verified</b><br>
 Confirms the level is possible, but no solution replay is available.
